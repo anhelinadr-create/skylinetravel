@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SkyLine Travel — Бронювання турів</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="#home" class="logo">SkyLine <span>Travel</span></a>
+      <nav class="nav-links">
+        <a href="#home">Головна</a>
+        <a href="#tours">Тури</a>
+        <a href="#benefits">Переваги</a>
+        <a href="#about">Про нас</a>
+        <a href="#contact">Контакти</a>
+      </nav>
+      <a href="#tours" class="btn btn-primary">Обрати тур</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Ангеліна Дронь 4-14</span>
+          <h1>Відкрийте світ із сучасною туристичною агенцією нового формату</h1>
+          <p>
+            SkyLine Travel — це стильний сервіс бронювання турів, де зручно обирати напрямки,
+            переглядати актуальні ціни та миттєво розраховувати вартість подорожі залежно від дати й кількості осіб.
+          </p>
+          <div class="hero-actions">
+            <a href="#tours" class="btn btn-primary">Переглянути тури</a>
+            <a href="#about" class="btn btn-secondary">Дізнатися більше</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat">
+              <h3>6</h3>
+              <p>готових турів для бронювання</p>
+            </div>
+            <div class="stat">
+              <h3>24/7</h3>
+              <p>підтримка клієнтів онлайн</p>
+            </div>
+            <div class="stat">
+              <h3>100%</h3>
+              <p>прозорий розрахунок вартості</p>
+            </div>
+          </div>
+        </div>
+        <div class="hero-card">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80" alt="Подорож до моря" />
+          <div class="floating-badge">
+            <strong>Літні пропозиції вже доступні</strong>
+            <span>Обирайте тур, дату поїздки та кількість мандрівників — сайт автоматично порахує підсумкову вартість.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tours">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Популярні тури</h2>
+            <p>Кожен тур містить фото, стислий опис, тривалість, базову ціну за одну особу та кнопку бронювання з інтерактивним калькулятором.</p>
+          </div>
+        </div>
+
+        <div class="tours-grid">
+          <article class="tour-card">
+            <img src="https://images.unsplash.com/photo-1525874684015-58379d421a52?auto=format&fit=crop&w=1200&q=80" alt="Італія" />
+            <div class="tour-content">
+              <div class="tour-meta"><span>7 днів</span><span>Італія</span></div>
+              <h3>Романтична Італія</h3>
+              <p>Рим, Флоренція та Венеція в одному турі: архітектура, гастрономія, мистецтво та атмосфера справжньої Європи.</p>
+              <div class="tour-features">
+                <span>Сніданки</span><span>Екскурсії</span><span>4★ готель</span>
+              </div>
+              <div class="tour-footer">
+                <div class="tour-price"><small>від / 1 особа</small><strong>€850</strong></div>
+                <button class="btn btn-primary open-booking" data-tour="Романтична Італія" data-price="850" data-days="7">Забронювати</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="tour-card">
+            <img src="https://images.unsplash.com/photo-1576485375217-d6a95e34d043?auto=format&fit=crop&w=1200&q=80" alt="Єгипет" />
+            <div class="tour-content">
+              <div class="tour-meta"><span>8 днів</span><span>Єгипет</span></div>
+              <h3>Сонячний Єгипет</h3>
+              <p>All inclusive у Хургаді: пляжі Червоного моря, готель 5★, теплий клімат і можливість активного морського відпочинку.</p>
+              <div class="tour-features">
+                <span>All inclusive</span><span>5★ готель</span><span>Переліт</span>
+              </div>
+              <div class="tour-footer">
+                <div class="tour-price"><small>від / 1 особа</small><strong>€520</strong></div>
+                <button class="btn btn-primary open-booking" data-tour="Сонячний Єгипет" data-price="520" data-days="8">Забронювати</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="tour-card">
+            <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?auto=format&fit=crop&w=1200&q=80" alt="Париж" />
+            <div class="tour-content">
+              <div class="tour-meta"><span>4 дні</span><span>Франція</span></div>
+              <h3>Париж: місто кохання</h3>
+              <p>Ідеальний тур для романтичного вікенду: Ейфелева вежа, прогулянка Сеною, Лувр і затишок вулиць Монмартру.</p>
+              <div class="tour-features">
+                <span>Вікенд-тур</span><span>Фотозони</span><span>Центр міста</span>
+              </div>
+              <div class="tour-footer">
+                <div class="tour-price"><small>від / 1 особа</small><strong>€650</strong></div>
+                <button class="btn btn-primary open-booking" data-tour="Париж: місто кохання" data-price="650" data-days="4">Забронювати</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="tour-card">
+            <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1200&q=80" alt="Дубай" />
+            <div class="tour-content">
+              <div class="tour-meta"><span>6 днів</span><span>ОАЕ</span></div>
+              <h3>Дубай: розкіш і майбутнє</h3>
+              <p>Футуристичне місто, хмарочоси, пляжі, шопінг і пустельне сафарі — для тих, хто любить сучасний преміальний відпочинок.</p>
+              <div class="tour-features">
+                <span>Преміум</span><span>Сафарі</span><span>Пляжі</span>
+              </div>
+              <div class="tour-footer">
+                <div class="tour-price"><small>від / 1 особа</small><strong>€900</strong></div>
+                <button class="btn btn-primary open-booking" data-tour="Дубай: розкіш і майбутнє" data-price="900" data-days="6">Забронювати</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="tour-card">
+            <img src="https://images.unsplash.com/photo-1589394815804-964ed0be2eb5?auto=format&fit=crop&w=1200&q=80" alt="Таїланд" />
+            <div class="tour-content">
+              <div class="tour-meta"><span>10 днів</span><span>Таїланд</span></div>
+              <h3>Екзотичний Таїланд</h3>
+              <p>Пхукет, острови, тропічний відпочинок, яскрава кухня та море вражень для тих, хто мріє про справжню екзотику.</p>
+              <div class="tour-features">
+                <span>Острови</span><span>Екзотика</span><span>Трансфер</span>
+              </div>
+              <div class="tour-footer">
+                <div class="tour-price"><small>від / 1 особа</small><strong>€1200</strong></div>
+                <button class="btn btn-primary open-booking" data-tour="Екзотичний Таїланд" data-price="1200" data-days="10">Забронювати</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="tour-card">
+            <img src="https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=1200&q=80" alt="Грузія" />
+            <div class="tour-content">
+              <div class="tour-meta"><span>5 днів</span><span>Грузія</span></div>
+              <h3>Грузія: вино і гори</h3>
+              <p>Тбілісі, Кахетія та колоритні краєвиди Кавказу. Тур для поціновувачів гастрономії, вина та теплої атмосфери.</p>
+              <div class="tour-features">
+                <span>Дегустації</span><span>Гори</span><span>Авторський тур</span>
+              </div>
+              <div class="tour-footer">
+                <div class="tour-price"><small>від / 1 особа</small><strong>€400</strong></div>
+                <button class="btn btn-primary open-booking" data-tour="Грузія: вино і гори" data-price="400" data-days="5">Забронювати</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="benefits">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Чому обирають SkyLine Travel</h2>
+            <p>Сайт поєднує сучасний дизайн, зрозумілу навігацію та функціональність, яка допомагає швидко прийняти рішення про бронювання туру.</p>
+          </div>
+        </div>
+        <div class="benefits">
+          <div class="benefit-card">
+            <h3>Прозорі ціни</h3>
+            <p>Клієнт одразу бачить базову ціну та фінальну суму після вибору дати поїздки й кількості осіб.</p>
+          </div>
+          <div class="benefit-card">
+            <h3>Сучасний інтерфейс</h3>
+            <p>Легкий дизайн у блакитних тонах створює асоціацію з відпочинком, небом, морем і комфортом.</p>
+          </div>
+          <div class="benefit-card">
+            <h3>Швидке бронювання</h3>
+            <p>Форма відкривається в модальному вікні без переходу на інші сторінки, що спрощує взаємодію.</p>
+          </div>
+          <div class="benefit-card">
+            <h3>Готові сценарії турів</h3>
+            <p>Кожен тур має фото, стислий опис, набір переваг і логічно оформлену кнопку дії.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container about-grid">
+        <div class="about-card">
+          <img src="https://images.unsplash.com/photo-1488085061387-422e29b40080?auto=format&fit=crop&w=1200&q=80" alt="Подорожі світом" />
+        </div>
+        <div class="about-card about-text">
+          <h2>Про нашу агенцію</h2>
+          <p>SkyLine Travel — це туристична агенція, орієнтована на зручне онлайн-бронювання турів для сучасних мандрівників. Ми поєднуємо естетику digital-сервісу з класичними перевагами туристичного супроводу.</p>
+          <p>Наша мета — зробити вибір подорожі простим, зрозумілим та емоційно привабливим. Саме тому сайт містить не лише красиву візуальну частину, а й реальну інтерактивну функцію обчислення вартості бронювання.</p>
+          <p>Платформа може бути легко адаптована під навчальний проєкт, демонстраційний сайт або повноцінний комерційний ресурс туристичної компанії.</p>
+          <a href="#contact" class="btn btn-primary">Зв'язатися з нами</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container contact-grid">
+        <div class="contact-card">
+          <h2>Контакти</h2>
+          <p>Ми допоможемо підібрати ідеальний тур, уточнити програму поїздки та оформити бронювання у зручний для вас спосіб.</p>
+          <div class="contact-list">
+            <div class="contact-item">📞 +38 (097) 555-24-24</div>
+            <div class="contact-item">✉️ skylinetravel@agency.ua</div>
+            <div class="contact-item">📍 м. Київ, вул. Туристична, 12</div>
+            <div class="contact-item">🕘 Пн–Сб: 09:00–19:00</div>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <h2>Напишіть нам</h2>
+          <p>Залиште короткий запит, і менеджер зв’яжеться з вами для консультації щодо туру або індивідуальної подорожі.</p>
+          <form class="mini-form">
+            <input type="text" placeholder="Ваше ім’я" required>
+            <input type="tel" placeholder="Телефон" required>
+            <input type="email" placeholder="Email" required>
+            <textarea placeholder="Напишіть, який тур вас цікавить"></textarea>
+            <button type="submit" class="btn btn-primary">Надіслати запит</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-box">
+      <p>© 2026 SkyLine Travel. Усі права захищено.</p>
+      <p>Ангеліна Дронь 4-14.</p>
+    </div>
+  </footer>
+
+  <div class="modal" id="bookingModal">
+    <div class="modal-box">
+      <button class="close-btn" id="closeModal">×</button>
+      <h3 id="modalTourTitle">Бронювання туру</h3>
+      <p>Оберіть дату поїздки та кількість осіб — фінальна вартість буде розрахована автоматично.</p>
+
+      <form class="booking-form" id="bookingForm">
+        <label>
+          Ім’я та прізвище
+          <input type="text" id="clientName" placeholder="Введіть ваше ім’я" required>
+        </label>
+
+        <label>
+          Email
+          <input type="email" id="clientEmail" placeholder="example@email.com" required>
+        </label>
+
+        <label>
+          Дата поїздки
+          <input type="date" id="tripDate" required>
+        </label>
+
+        <label>
+          Кількість осіб
+          <select id="peopleCount" required>
+            <option value="1">1 особа</option>
+            <option value="2">2 особи</option>
+            <option value="3">3 особи</option>
+            <option value="4">4 особи</option>
+            <option value="5">5 осіб</option>
+            <option value="6">6 осіб</option>
+          </select>
+        </label>
+
+        <div class="price-box">
+          <small>Фінальна вартість туру</small>
+          <strong id="totalPrice">€0</strong>
+          <small id="priceDescription">Ціна залежить від сезону та кількості осіб.</small>
+        </div>
+
+        <div class="booking-note">У високий сезон застосовується надбавка +15%, а для бронювання від 4 осіб діє знижка 7%.</div>
+
+        <button type="submit" class="btn btn-primary">Підтвердити бронювання</button>
+        <div class="success-message" id="successMessage">Дякуємо! Ваш запит на бронювання прийнято. Наш менеджер зв’яжеться з вами найближчим часом.</div>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
